@@ -1,9 +1,5 @@
 # Session 14 - Advanced NumPy
 
-- **YouTube Video:** [Session 14 - Advanced Numpy | Data Science Mentorship Program (DSMP) 2022-23 | Free Session](https://www.youtube.com/watch?v=40xGMygHMDU)
-- **Duration:** 1h 49m 14s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
-
 ## Notebooks
 
 - **Session Notebook:** [`session_14_advanced_numpy.ipynb`](./session_14_advanced_numpy.ipynb) — [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1RVe07-2VU4Jft8GLFyf10PrQIOVfffaR?usp=sharing)

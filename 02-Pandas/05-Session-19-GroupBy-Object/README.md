@@ -1,8 +1,5 @@
 # Session 19 - GroupBy Object in Pandas
 
-- **YouTube Video:** [Session 19 - GroupBy Object in Pandas | Data Science Mentorship Program (DSMP) 2022-23](https://www.youtube.com/watch?v=LPBjF4_gZnI)
-- **Duration:** 2h 09m 06s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
 - **Datasets (Google Drive):** [Download Datasets](https://drive.google.com/drive/folders/1IiMIOGCv-giUV_rtF02sImgkaVuAQxkz?usp=share_link)
 
 ## Notebooks

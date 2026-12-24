@@ -1,8 +1,5 @@
 # Session 16 - Pandas Series
 
-- **YouTube Video:** [Session 16 - Pandas Series| Data Science Mentorship Program (DSMP) 2022-23 | Free Session](https://www.youtube.com/watch?v=zCDVUyq8lkw)
-- **Duration:** 2h 07m 18s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
 - **Datasets (Google Drive):** [Download Datasets](https://drive.google.com/drive/folders/1aUJ85Ea-TxVWSQNvtKjkz75fqEAqFHk6?usp=share_link)
 
 ## Notebooks

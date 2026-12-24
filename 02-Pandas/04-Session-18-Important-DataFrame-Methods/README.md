@@ -1,8 +1,5 @@
 # Session 18 - Important DataFrame Methods
 
-- **YouTube Video:** [Session 18 - Important DataFrame Methods | Data Science Mentorship Program (DSMP) 2022-23](https://www.youtube.com/watch?v=zTa4MIrGTIE)
-- **Duration:** 2h 12m 15s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
 - **Datasets (Google Drive):** [Download Datasets](https://drive.google.com/drive/folders/18ZsL5K8PiFT9GS1631lpGIE3HMR0n1G8?usp=share_link)
 
 ## Notebooks

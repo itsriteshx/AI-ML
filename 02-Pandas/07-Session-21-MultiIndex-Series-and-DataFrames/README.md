@@ -1,8 +1,5 @@
 # Session 21 - MultiIndex Series and DataFrames
 
-- **YouTube Video:** [Session 21 - MultiIndex Series and DataFrames | DSMP 2022-23](https://www.youtube.com/watch?v=QzoRUwz8DoM)
-- **Duration:** 1h 57m 54s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
 - **Datasets (Google Drive):** [Download Datasets](https://drive.google.com/drive/folders/1AP_M96SnIe985aQQp9SmDkz69AXHrs5t?usp=share_link)
 
 ## Notebooks

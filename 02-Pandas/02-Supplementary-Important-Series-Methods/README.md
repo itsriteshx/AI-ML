@@ -1,8 +1,5 @@
 # Important Series Methods (Supplementary)
 
-- **YouTube Video:** [Important Series Methods | Supplementary Session | DSMP 2022-23](https://www.youtube.com/watch?v=80QpbZA38HA)
-- **Duration:** 25m 09s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
 - **Datasets (Google Drive):** [Download Datasets](https://drive.google.com/drive/folders/1aUJ85Ea-TxVWSQNvtKjkz75fqEAqFHk6?usp=share_link)
 
 ## Notebooks

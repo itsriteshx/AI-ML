@@ -1,9 +1,5 @@
 # Session 15 - NumPy Tricks
 
-- **YouTube Video:** [Session 15 - Numpy Tricks | Data Science Mentorship Program (DSMP) 2022-23 | Free Session](https://www.youtube.com/watch?v=jFBpnd0G09o)
-- **Duration:** 1h 30m 34s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
-
 ## Notebooks
 
 - **Session Notebook:** [`session_15_numpy_tricks.ipynb`](./session_15_numpy_tricks.ipynb) — [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1PUW-yXxbkSYgvlhC5_zf30aOVyKYo9AC?usp=sharing)

@@ -1,8 +1,5 @@
 # Session 22 - Vectorized String, DateTime & Pivot Table
 
-- **YouTube Video:** [Session 22 - Vectorized String Operations | DateTime in Pandas | Pivot Table | DSMP 2022-23](https://www.youtube.com/watch?v=UE6DmRQJ2w8)
-- **Duration:** 2h 06m 24s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
 - **Datasets (Google Drive):** [Download Datasets](https://drive.google.com/drive/folders/1Vy1LilxgmyBiDg-UAnrBnJ5R1XBvwHGx?usp=share_link)
 
 ## Notebooks

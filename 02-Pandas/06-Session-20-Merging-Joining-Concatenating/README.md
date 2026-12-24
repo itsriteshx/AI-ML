@@ -1,8 +1,5 @@
 # Session 20 - Merging, Joining & Concatenating
 
-- **YouTube Video:** [Session 20 - Merging, Joining & Concatenating | DSMP 2022-23](https://www.youtube.com/watch?v=Ssy1EfK5S-o)
-- **Duration:** 2h 15m 18s
-- **Playlist:** [CampusX DSMP 2022–23](https://www.youtube.com/playlist?list=PLKnIA16_RmvbAlyx4_rdtR66B7EHX5k3z)
 - **Datasets (Google Drive):** [Download Datasets](https://drive.google.com/drive/folders/1tE0LxbzsVX70y8Br_VxiZas288ODDBup?usp=share_link)
 
 ## Notebooks
