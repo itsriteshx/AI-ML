@@ -1,6 +1,9 @@
 # Day 16 — Working with JSON and SQL in Pandas
 
 - **Original PDF Notes:** [`Day_16_Working_with_JSON_and_SQL.pdf`](./Day_16_Working_with_JSON_and_SQL.pdf) (20 pages)
+- **Notebook:** [`day16.ipynb`](./day16.ipynb)
+- **Dataset:** [`train.json`](./train.json)
+- **External Dataset:** [World SQL Dataset (Kaggle)](https://www.kaggle.com/busielmorley/worldcities-pop-lang-rank-sql-create-tbls?select=world.sql) • [XAMPP Download](https://www.apachefriends.org/index.html)
 
 ---
 
