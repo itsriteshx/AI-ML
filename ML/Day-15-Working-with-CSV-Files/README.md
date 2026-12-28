@@ -1,6 +1,9 @@
 # Day 15 — Working with CSV Files (`pandas.read_csv`)
 
 - **Original PDF Notes:** [`Day_15_Working_with_CSV_Files.pdf`](./Day_15_Working_with_CSV_Files.pdf) (18 pages)
+- **Notebook:** [`working-with-csv.ipynb`](./working-with-csv.ipynb)
+- **Datasets:** [`aug_train.csv`](./aug_train.csv), [`IPL Matches 2008-2020.csv`](./IPL%20Matches%202008-2020.csv), [`movie_titles_metadata.tsv`](./movie_titles_metadata.tsv), [`test.csv`](./test.csv), [`zomato.csv`](./zomato.csv)
+- **External Dataset:** [Books Dataset (BX)](http://www2.informatik.uni-freiburg.de/~cziegler/BX/)
 
 ---
 
