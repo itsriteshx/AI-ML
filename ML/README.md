@@ -1,4 +1,4 @@
-# ML — 100 Days of Machine Learning Notes (Days 01–12)
+# ML — 100 Days of Machine Learning Notes (Days 01–17)
 
 Theoretical notes and split PDF chapters extracted from CampusX's *100 Days of Machine Learning* PDF notes.
 
@@ -16,3 +16,8 @@ Theoretical notes and split PDF chapters extracted from CampusX's *100 Days of M
 | Day 10 | Data Science Job Roles | [Notes](./Day-10-Data-Science-Job-Roles/) | [`Day_10_Data_Science_Job_Roles.pdf`](./Day-10-Data-Science-Job-Roles/Day_10_Data_Science_Job_Roles.pdf) |
 | Day 11 | Tensors in Machine Learning | [Notes](./Day-11-Tensors-in-Machine-Learning/) | [`Day_11_Tensors_in_Machine_Learning.pdf`](./Day-11-Tensors-in-Machine-Learning/Day_11_Tensors_in_Machine_Learning.pdf) |
 | Day 12 | Setting Up Data Science Tools | [Notes](./Day-12-Setting-Up-Data-Science-Tools/) | [`Day_12_Setting_Up_Data_Science_Tools.pdf`](./Day-12-Setting-Up-Data-Science-Tools/Day_12_Setting_Up_Data_Science_Tools.pdf) |
+| Day 13 | End to End Toy Project (`placement.csv`) | [Notes](./Day-13-End-to-End-Toy-Project/) | [`Day_13_End_to_End_Toy_Project.pdf`](./Day-13-End-to-End-Toy-Project/Day_13_End_to_End_Toy_Project.pdf) |
+| Day 14 | Framing a Machine Learning Problem | [Notes](./Day-14-Framing-a-Machine-Learning-Problem/) | [`Day_14_Framing_a_Machine_Learning_Problem.pdf`](./Day-14-Framing-a-Machine-Learning-Problem/Day_14_Framing_a_Machine_Learning_Problem.pdf) |
+| Day 15 | Working with CSV Files | [Notes](./Day-15-Working-with-CSV-Files/) | [`Day_15_Working_with_CSV_Files.pdf`](./Day-15-Working-with-CSV-Files/Day_15_Working_with_CSV_Files.pdf) |
+| Day 16 | Working with JSON and SQL | [Notes](./Day-16-Working-with-JSON-and-SQL/) | [`Day_16_Working_with_JSON_and_SQL.pdf`](./Day-16-Working-with-JSON-and-SQL/Day_16_Working_with_JSON_and_SQL.pdf) |
+| Day 17 | Fetching Data From an API | [Notes](./Day-17-Fetching-Data-From-an-API/) | [`Day_17_Fetching_Data_From_an_API.pdf`](./Day-17-Fetching-Data-From-an-API/Day_17_Fetching_Data_From_an_API.pdf) |
