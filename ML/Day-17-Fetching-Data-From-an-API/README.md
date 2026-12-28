@@ -1,6 +1,8 @@
 # Day 17 — Fetching Data From an API (TMDB API)
 
 - **Original PDF Notes:** [`Day_17_Fetching_Data_From_an_API.pdf`](./Day_17_Fetching_Data_From_an_API.pdf) (14 pages)
+- **Notebook:** [`day17.ipynb`](./day17.ipynb)
+- **Dataset:** [`movies.csv`](./movies.csv)
 
 ---
 
