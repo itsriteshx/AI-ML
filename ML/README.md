@@ -1,4 +1,4 @@
-# ML — 100 Days of Machine Learning Notes (Days 01–17)
+# ML — 100 Days of Machine Learning Notes (Days 01–22)
 
 Theoretical notes and split PDF chapters extracted from CampusX's *100 Days of Machine Learning* PDF notes.
 
@@ -21,3 +21,8 @@ Theoretical notes and split PDF chapters extracted from CampusX's *100 Days of M
 | Day 15 | Working with CSV Files | [Notes](./Day-15-Working-with-CSV-Files/) | [`Day_15_Working_with_CSV_Files.pdf`](./Day-15-Working-with-CSV-Files/Day_15_Working_with_CSV_Files.pdf) |
 | Day 16 | Working with JSON and SQL | [Notes](./Day-16-Working-with-JSON-and-SQL/) | [`Day_16_Working_with_JSON_and_SQL.pdf`](./Day-16-Working-with-JSON-and-SQL/Day_16_Working_with_JSON_and_SQL.pdf) |
 | Day 17 | Fetching Data From an API | [Notes](./Day-17-Fetching-Data-From-an-API/) | [`Day_17_Fetching_Data_From_an_API.pdf`](./Day-17-Fetching-Data-From-an-API/Day_17_Fetching_Data_From_an_API.pdf) |
+| Day 18 | Web Scraping (`BeautifulSoup`) | [Notes](./Day-18-Web-Scraping/) | [`Day_18_Web_Scraping.pdf`](./Day-18-Web-Scraping/Day_18_Web_Scraping.pdf) |
+| Day 19 | Understanding Your Data | [Notes](./Day-19-Understanding-Your-Data/) | [`Day_19_Understanding_Your_Data.pdf`](./Day-19-Understanding-Your-Data/Day_19_Understanding_Your_Data.pdf) |
+| Day 20 | EDA — Univariate Analysis | [Notes](./Day-20-EDA-Univariate-Analysis/) | [`Day_20_EDA_Univariate_Analysis.pdf`](./Day-20-EDA-Univariate-Analysis/Day_20_EDA_Univariate_Analysis.pdf) |
+| Day 21 | EDA — Bivariate & Multivariate Analysis | [Notes](./Day-21-EDA-Bivariate-and-Multivariate-Analysis/) | [`Day_21_EDA_Bivariate_and_Multivariate_Analysis.pdf`](./Day-21-EDA-Bivariate-and-Multivariate-Analysis/Day_21_EDA_Bivariate_and_Multivariate_Analysis.pdf) |
+| Day 22 | Pandas Profiling (Automated EDA) | [Notes](./Day-22-Pandas-Profiling/) | [`Day_22_Pandas_Profiling.pdf`](./Day-22-Pandas-Profiling/Day_22_Pandas_Profiling.pdf) |
