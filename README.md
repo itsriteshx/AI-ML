@@ -8,7 +8,7 @@ Structured notes and Google Colab notebooks following **CampusX** YouTube course
 - [x] **[02-Pandas](./02-Pandas/)** — Sessions 16–22 + Supplementary (8 lectures, 10 notebooks)
 - [x] **[03-Matplotlib](./03-Matplotlib/)** — Sessions 23–24 (2 lectures, 2 notebooks)
 - [x] **[04-Seaborn](./04-Seaborn/)** — Sessions 25–26 (2 lectures, 2 notebooks)
-- [x] **[ML](./ML/)** — 100 Days of Machine Learning Notes, Days 01–22 (22 lectures, Markdown notes + split PDFs + notebooks/datasets)
+- [x] **[ML](./ML/)** — 100 Days of Machine Learning Notes, Days 01–32 (32 lectures, Markdown notes + split PDFs + notebooks/datasets)
 
 ## Lecture Index
 

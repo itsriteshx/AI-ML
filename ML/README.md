@@ -1,4 +1,4 @@
-# ML — 100 Days of Machine Learning Notes (Days 01–22)
+# ML — 100 Days of Machine Learning Notes (Days 01–32)
 
 Theoretical notes and split PDF chapters extracted from CampusX's *100 Days of Machine Learning* PDF notes.
 
@@ -26,3 +26,13 @@ Theoretical notes and split PDF chapters extracted from CampusX's *100 Days of M
 | Day 20 | EDA — Univariate Analysis | [Notes](./Day-20-EDA-Univariate-Analysis/) | [`Day_20_EDA_Univariate_Analysis.pdf`](./Day-20-EDA-Univariate-Analysis/Day_20_EDA_Univariate_Analysis.pdf) |
 | Day 21 | EDA — Bivariate & Multivariate Analysis | [Notes](./Day-21-EDA-Bivariate-and-Multivariate-Analysis/) | [`Day_21_EDA_Bivariate_and_Multivariate_Analysis.pdf`](./Day-21-EDA-Bivariate-and-Multivariate-Analysis/Day_21_EDA_Bivariate_and_Multivariate_Analysis.pdf) |
 | Day 22 | Pandas Profiling (Automated EDA) | [Notes](./Day-22-Pandas-Profiling/) | [`Day_22_Pandas_Profiling.pdf`](./Day-22-Pandas-Profiling/Day_22_Pandas_Profiling.pdf) |
+| Day 23 | Feature Engineering | [Notes](./Day-23-Feature-Engineering/) | [`Day_23_Feature_Engineering.pdf`](./Day-23-Feature-Engineering/Day_23_Feature_Engineering.pdf) |
+| Day 24 | Feature Scaling — Standardization | [Notes](./Day-24-Standardization/) | [`Day_24_Standardization.pdf`](./Day-24-Standardization/Day_24_Standardization.pdf) |
+| Day 25 | Feature Scaling — Normalization | [Notes](./Day-25-Normalization/) | [`Day_25_Normalization.pdf`](./Day-25-Normalization/Day_25_Normalization.pdf) |
+| Day 26 | Ordinal & Label Encoding | [Notes](./Day-26-Ordinal-Encoding/) | [`Day_26_Ordinal_Encoding.pdf`](./Day-26-Ordinal-Encoding/Day_26_Ordinal_Encoding.pdf) |
+| Day 27 | One-Hot Encoding | [Notes](./Day-27-One-Hot-Encoding/) | [`Day_27_One-Hot-Encoding.pdf`](./Day-27-One-Hot-Encoding/Day_27_One_Hot_Encoding.pdf) |
+| Day 28 | ColumnTransformer | [Notes](./Day-28-Column-Transformer/) | [`Day_28_Column_Transformer.pdf`](./Day-28-Column-Transformer/Day_28_Column_Transformer.pdf) |
+| Day 29 | Scikit-Learn Pipelines | [Notes](./Day-29-Sklearn-Pipelines/) | [`Day_29_Sklearn_Pipelines.pdf`](./Day-29-Sklearn-Pipelines/Day_29_Sklearn_Pipelines.pdf) |
+| Day 30 | Function Transformer | [Notes](./Day-30-Function-Transformer/) | [`Day_30_Function_Transformer.pdf`](./Day-30-Function-Transformer/Day_30_Function_Transformer.pdf) |
+| Day 31 | Power Transformer (Box-Cox & Yeo-Johnson) | [Notes](./Day-31-Power-Transformer/) | [`Day_31_Power_Transformer.pdf`](./Day-31-Power-Transformer/Day_31_Power_Transformer.pdf) |
+| Day 32 | Binning & Binarization | [Notes](./Day-32-Binning-and-Binarization/) | [`Day_32_Binning_and_Binarization.pdf`](./Day-32-Binning-and-Binarization/Day_32_Binning_and_Binarization.pdf) |
