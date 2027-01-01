@@ -94,7 +94,51 @@ df = pd.DataFrame({
 })
 ```
 
-### 5. Pagination Loop
+### 5. Updated AmbitionBox Selectors (2026 Live HTML — Tested ✅)
+
+AmbitionBox redesigned its frontend since the 2021 video (switched to Tailwind CSS), so the old `p.rating` / `a.review-count` / `div.company-content-wrapper` selectors now return `[]`.
+
+| Field | Old Video Selector (2021) | Working Selector (2026) |
+|---|---|---|
+| **Company Card** | `div.company-content-wrapper` | `div[data-testid^="loc-company-card-"]` |
+| **Company Name** | `h2` | `h2` |
+| **Rating** | `p.rating` | `span.text-primary-text.font-pn-700` *(full: `text-primary-text font-pn-700 text-sm !text-[14px] !leading-[14px]`)* |
+| **Reviews** | `a.review-count` | `span.pl-1.font-pn-400` *(full: `pl-1 text-[14px] font-pn-400 leading-5 text-[#4E597B] max-md:text-[12px]`)* |
+| **Industry \| Location** | `p.infoEntity` | `span.overflow-hidden.text-left` *(full: `overflow-hidden text-left text-[14px] font-pn-400 leading-5 tracking-[0.25px] text-[#394468] max-md:text-[12px] max-md:leading-4`)* |
+
+**Direct one-liners (matching the video style):**
+```python
+# Rating
+soup.find_all('span', class_='text-primary-text font-pn-700 text-sm !text-[14px] !leading-[14px]')
+
+# Reviews
+soup.find_all('span', class_='pl-1 text-[14px] font-pn-400 leading-5 text-[#4E597B] max-md:text-[12px]')
+
+# Industry | Location
+soup.find_all('span', class_='overflow-hidden text-left text-[14px] font-pn-400 leading-5 tracking-[0.25px] text-[#394468] max-md:text-[12px] max-md:leading-4')
+```
+
+**Working 2026 card-container scraper (returns 20/20 companies per page):**
+```python
+import re
+import pandas as pd
+
+cards = soup.find_all('div', attrs={'data-testid': re.compile(r'^loc-company-card-')})
+rows = []
+for c in cards:
+    name = c.find('h2').get_text(strip=True) if c.find('h2') else None
+    rating_el = c.select_one('span.text-primary-text.font-pn-700')
+    rating = rating_el.get_text(strip=True) if rating_el else None
+    rev_el = c.select_one('span.pl-1.font-pn-400')
+    reviews = re.sub(r'[^0-9.kKmMlL]', '', rev_el.get_text()) if rev_el else None
+    info_el = c.select_one('span.overflow-hidden.text-left')
+    info = info_el.get_text(strip=True) if info_el else None
+    rows.append({'name': name, 'rating': rating, 'reviews': reviews, 'info': info})
+
+df = pd.DataFrame(rows)
+```
+
+### 6. Pagination Loop
 Loop over `?page={j}` and combine per-page DataFrames using `pd.concat(frames, ignore_index=True)` *(replaces deprecated `df.append()`)*.
 
 ---
